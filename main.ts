@@ -1,3 +1,10 @@
+// Cinder Bay GP — the entry for make.fun's "Make the best racing game" bounty.
+// The game itself lives in game/ (a top-down circuit racer: 3 laps, 8 cars,
+// boost pads, checkpoints, a live minimap and a finish-line results screen).
+// This program hands it in: it copies game/ and screenshots/ from beside
+// this file to /output and writes /output/dossier.json, the summary the
+// judge reads, with the vendored make.fun library.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
